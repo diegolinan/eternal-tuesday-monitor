@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-11-27",
+  "edition": "2026-11-28",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "zq6jeZHNas",
-    "text": "Technology presumes there's just one right way to do things and there never is.",
-    "author": "Robert M. Pirsig"
+    "id": "ghsWhOeHC-85",
+    "text": "We must overcome the notion that we must be regular. It robs you of the chance to be extraordinary and leads you to the mediocre.",
+    "author": "Uta Hagen"
   },
-  "sha256": "0e0121bc06ddc2f31cb93b67bfacc811d0200d775cf8fc6dbbb7b58bcf188d61"
+  "sha256": "9442b658efe7f80614a38bc94bbb7c1aedef9561eeb7b5bc56801b629d76ffcb"
 }
