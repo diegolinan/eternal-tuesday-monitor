@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-11-28",
+  "edition": "2026-11-29",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "ghsWhOeHC-85",
-    "text": "We must overcome the notion that we must be regular. It robs you of the chance to be extraordinary and leads you to the mediocre.",
-    "author": "Uta Hagen"
+    "id": "vmmay0GtEHcT",
+    "text": "The poor man is not he who is without a cent, but he who is without a dream.",
+    "author": "Harry Kemp"
   },
-  "sha256": "9442b658efe7f80614a38bc94bbb7c1aedef9561eeb7b5bc56801b629d76ffcb"
+  "sha256": "93046744fb85b7a9ec0a97b9d32ef51af674172abd7c4e2571e78650f78b6115"
 }
