@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-11-29",
+  "edition": "2026-12-01",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "vmmay0GtEHcT",
-    "text": "The poor man is not he who is without a cent, but he who is without a dream.",
-    "author": "Harry Kemp"
+    "id": "ghVnmSpeAo",
+    "text": "Everything comes to him who hustles while he waits.",
+    "author": "Thomas Edison"
   },
-  "sha256": "93046744fb85b7a9ec0a97b9d32ef51af674172abd7c4e2571e78650f78b6115"
+  "sha256": "79be63588dfa58e0876e2540d2f4cfd6a7a3d40695082985ac484fd5108d6133"
 }
