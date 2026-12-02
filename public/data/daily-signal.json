@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-01",
+  "edition": "2026-12-02",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "ghVnmSpeAo",
-    "text": "Everything comes to him who hustles while he waits.",
-    "author": "Thomas Edison"
+    "id": "f_qbp04Wwq",
+    "text": "Talent is God given. Be humble. Fame is man-given. Be grateful. Conceit is self-given. Be careful.",
+    "author": "John Wooden"
   },
-  "sha256": "79be63588dfa58e0876e2540d2f4cfd6a7a3d40695082985ac484fd5108d6133"
+  "sha256": "b117ff84a554e985a41c33c0ed0347c53ade41bff014b2f99ecff9e6f06b3b44"
 }
