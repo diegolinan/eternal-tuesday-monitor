@@ -4,7 +4,7 @@
   "releaseId": "release-2026-09-09",
   "dataCutoff": "2026-09-09",
   "publishedOn": "2026-09-09",
-  "freshnessEvaluatedOn": "2026-12-02",
+  "freshnessEvaluatedOn": "2026-12-03",
   "freshnessPolicyVersion": "freshness-policy-1-0",
   "modelEvaluationPolicyVersion": "model-evaluation-adoption-v1",
   "methodologyVersion": "ETM-1.0",
@@ -36,7 +36,7 @@
         "AGE_THRESHOLD_EXCEEDED"
       ],
       "sourceAvailability": "UNKNOWN",
-      "evidenceAgeDays": 90,
+      "evidenceAgeDays": 91,
       "maxEvidenceAgeDays": 60,
       "stateHistory": [],
       "methodologyVersion": "SOURCE REVIEW 1",
@@ -71,7 +71,7 @@
         "AGE_THRESHOLD_EXCEEDED"
       ],
       "sourceAvailability": "UNKNOWN",
-      "evidenceAgeDays": 90,
+      "evidenceAgeDays": 91,
       "maxEvidenceAgeDays": 60,
       "stateHistory": [],
       "methodologyVersion": "SOURCE REVIEW 1",
@@ -106,7 +106,7 @@
         "AGE_THRESHOLD_EXCEEDED"
       ],
       "sourceAvailability": "UNKNOWN",
-      "evidenceAgeDays": 90,
+      "evidenceAgeDays": 91,
       "maxEvidenceAgeDays": 60,
       "stateHistory": [],
       "methodologyVersion": "SOURCE REVIEW 1",
@@ -140,7 +140,7 @@
         "WITHIN_POLICY_WINDOW"
       ],
       "sourceAvailability": "UNKNOWN",
-      "evidenceAgeDays": 90,
+      "evidenceAgeDays": 91,
       "maxEvidenceAgeDays": 180,
       "stateHistory": [],
       "methodologyVersion": "TicToc published protocol",
@@ -169,12 +169,12 @@
       "evidenceNote": "Release notes describe improved awareness of a user's local time for time-sensitive responses. This supports local-time grounding only. It is not evidence of per-message timestamps, elapsed-gap representation, resumption boundaries or revalidation policy.",
       "observationQualifiers": [],
       "applicability": "CURRENT",
-      "currentSufficiency": "SUFFICIENT",
+      "currentSufficiency": "RETEST_REQUIRED",
       "sufficiencyReasons": [
-        "WITHIN_POLICY_WINDOW"
+        "AGE_THRESHOLD_EXCEEDED"
       ],
       "sourceAvailability": "UNKNOWN",
-      "evidenceAgeDays": 90,
+      "evidenceAgeDays": 91,
       "maxEvidenceAgeDays": 90,
       "stateHistory": [],
       "methodologyVersion": "DOCUMENT REVIEW",
@@ -203,12 +203,12 @@
       "evidenceNote": "OpenAI describes a production memory architecture designed around continuity, relevance and freshness, with vendor-run evaluations involving passage-of-time-sensitive answers. This is substantive vendor evidence, not independent validation of every product behavior.",
       "observationQualifiers": [],
       "applicability": "CURRENT",
-      "currentSufficiency": "SUFFICIENT",
+      "currentSufficiency": "RETEST_REQUIRED",
       "sufficiencyReasons": [
-        "WITHIN_POLICY_WINDOW"
+        "AGE_THRESHOLD_EXCEEDED"
       ],
       "sourceAvailability": "UNKNOWN",
-      "evidenceAgeDays": 90,
+      "evidenceAgeDays": 91,
       "maxEvidenceAgeDays": 90,
       "stateHistory": [],
       "methodologyVersion": "DOCUMENT REVIEW",
@@ -239,12 +239,12 @@
         "INCONCLUSIVE"
       ],
       "applicability": "CURRENT",
-      "currentSufficiency": "SUFFICIENT",
+      "currentSufficiency": "RETEST_REQUIRED",
       "sufficiencyReasons": [
-        "WITHIN_POLICY_WINDOW"
+        "AGE_THRESHOLD_EXCEEDED"
       ],
       "sourceAvailability": "UNKNOWN",
-      "evidenceAgeDays": 90,
+      "evidenceAgeDays": 91,
       "maxEvidenceAgeDays": 90,
       "stateHistory": [],
       "methodologyVersion": "DOCUMENT REVIEW",
@@ -280,7 +280,7 @@
         "AGE_THRESHOLD_EXCEEDED"
       ],
       "sourceAvailability": "UNKNOWN",
-      "evidenceAgeDays": 90,
+      "evidenceAgeDays": 91,
       "maxEvidenceAgeDays": 30,
       "stateHistory": [],
       "methodologyVersion": "EVIDENCE SEARCH CUTOFF",
@@ -316,7 +316,7 @@
         "AGE_THRESHOLD_EXCEEDED"
       ],
       "sourceAvailability": "UNKNOWN",
-      "evidenceAgeDays": 90,
+      "evidenceAgeDays": 91,
       "maxEvidenceAgeDays": 30,
       "stateHistory": [],
       "methodologyVersion": "EVIDENCE SEARCH CUTOFF",
@@ -352,7 +352,7 @@
         "AGE_THRESHOLD_EXCEEDED"
       ],
       "sourceAvailability": "UNKNOWN",
-      "evidenceAgeDays": 90,
+      "evidenceAgeDays": 91,
       "maxEvidenceAgeDays": 30,
       "stateHistory": [],
       "methodologyVersion": "EVIDENCE SEARCH CUTOFF",
@@ -388,7 +388,7 @@
         "AGE_THRESHOLD_EXCEEDED"
       ],
       "sourceAvailability": "UNKNOWN",
-      "evidenceAgeDays": 90,
+      "evidenceAgeDays": 91,
       "maxEvidenceAgeDays": 30,
       "stateHistory": [],
       "methodologyVersion": "EVIDENCE SEARCH CUTOFF",
@@ -424,7 +424,7 @@
         "AGE_THRESHOLD_EXCEEDED"
       ],
       "sourceAvailability": "UNKNOWN",
-      "evidenceAgeDays": 90,
+      "evidenceAgeDays": 91,
       "maxEvidenceAgeDays": 30,
       "stateHistory": [],
       "methodologyVersion": "EVIDENCE SEARCH CUTOFF",
@@ -460,7 +460,7 @@
         "AGE_THRESHOLD_EXCEEDED"
       ],
       "sourceAvailability": "UNKNOWN",
-      "evidenceAgeDays": 90,
+      "evidenceAgeDays": 91,
       "maxEvidenceAgeDays": 30,
       "stateHistory": [],
       "methodologyVersion": "EVIDENCE SEARCH CUTOFF",
@@ -494,7 +494,7 @@
         "WITHIN_POLICY_WINDOW"
       ],
       "sourceAvailability": "UNKNOWN",
-      "evidenceAgeDays": 88,
+      "evidenceAgeDays": 89,
       "maxEvidenceAgeDays": 120,
       "stateHistory": [],
       "methodologyVersion": "CODEX-CLI-TEMPORAL-ANCHOR-1",
@@ -528,7 +528,7 @@
         "WITHIN_POLICY_WINDOW"
       ],
       "sourceAvailability": "UNKNOWN",
-      "evidenceAgeDays": 84,
+      "evidenceAgeDays": 85,
       "maxEvidenceAgeDays": 120,
       "stateHistory": [],
       "methodologyVersion": "CLAUDE-CODE-TERMINAL-STALE-READINESS-1",
@@ -572,7 +572,7 @@
         "WITHIN_POLICY_WINDOW"
       ],
       "sourceAvailability": "UNKNOWN",
-      "evidenceAgeDays": 84,
+      "evidenceAgeDays": 85,
       "maxEvidenceAgeDays": 120,
       "stateHistory": [],
       "methodologyVersion": "CLAUDE-CODE-TERMINAL-STALE-READINESS-1",
@@ -616,7 +616,7 @@
         "WITHIN_POLICY_WINDOW"
       ],
       "sourceAvailability": "UNKNOWN",
-      "evidenceAgeDays": 84,
+      "evidenceAgeDays": 85,
       "maxEvidenceAgeDays": 120,
       "stateHistory": [],
       "methodologyVersion": "CLAUDE-CODE-TERMINAL-STALE-READINESS-1",

@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-02",
+  "edition": "2026-12-03",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "f_qbp04Wwq",
-    "text": "Talent is God given. Be humble. Fame is man-given. Be grateful. Conceit is self-given. Be careful.",
-    "author": "John Wooden"
+    "id": "T-E-4pGn5i1",
+    "text": "One of the tests of leadership is the ability to recognize a problem before it becomes an emergency.",
+    "author": "Olivier Messiaen"
   },
-  "sha256": "b117ff84a554e985a41c33c0ed0347c53ade41bff014b2f99ecff9e6f06b3b44"
+  "sha256": "da1541c877041f89cf8f57f65c06c15b1c1e005c18dccb96a22cac8855ae2d40"
 }
