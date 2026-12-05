@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-04",
+  "edition": "2026-12-05",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "Kk81FRfUEi",
-    "text": "It is a characteristic of wisdom not to do desperate things.",
-    "author": "Henry David Thoreau"
+    "id": "m6XgvIBvOZTs",
+    "text": "They can do all because they think they can.",
+    "author": "Virgil"
   },
-  "sha256": "20a75786d38c8662cbfd54d43a14f3e72d8cb50d58379e294e631618c9af100f"
+  "sha256": "1c5998de6cbf9ed3e7d4709a9c96b25d2485a6f075c7673219b552e56e9cba7c"
 }
