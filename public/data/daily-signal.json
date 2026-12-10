@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-08",
+  "edition": "2026-12-10",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "CXJ3rBlnfFa2",
-    "text": "Myths which are believed in tend to become true.",
-    "author": "George Orwell"
+    "id": "DBkTDkczWkg",
+    "text": "You can't shake hands with a clenched fist.",
+    "author": "Indira Gandhi"
   },
-  "sha256": "ef73522235b15e45b865e28beb124ddfb5b91e38732896565d673c8091a2313d"
+  "sha256": "8c38b201d7935ad5d5aa784455943e424e97b22d730827be44a149e43230f4b1"
 }
