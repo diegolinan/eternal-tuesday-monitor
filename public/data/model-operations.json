@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-10T03:41:45.066Z",
+  "generatedAt": "2026-12-11T06:11:54.642Z",
   "models": [
     {
       "id": "model-discovered-bf6633ec0c95458490bf",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:33.607Z",
+        "checkedAt": "2026-12-11T06:11:28.648Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -32,13 +32,13 @@
       "id": "model-discovered-6da6fc40491d8151f8f7",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:32.647Z",
+        "checkedAt": "2026-12-11T06:11:26.416Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-11-17",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -58,13 +58,13 @@
       "id": "model-discovered-0bce11a7cb8d8694e874",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:32.816Z",
+        "checkedAt": "2026-12-11T06:11:26.695Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-11-17",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -84,13 +84,13 @@
       "id": "model-discovered-4319632508e1adccabaa",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:34.556Z",
+        "checkedAt": "2026-12-11T06:11:31.015Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-11-05",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -110,7 +110,7 @@
       "id": "model-discovered-b396cdd0d693b4967492",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:33.305Z",
+        "checkedAt": "2026-12-11T06:11:27.719Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -136,7 +136,7 @@
       "id": "model-discovered-9625deba508dde9aafb1",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:33.210Z",
+        "checkedAt": "2026-12-11T06:11:27.373Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -162,13 +162,13 @@
       "id": "model-discovered-60e719e8b504ff263317",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:32.965Z",
+        "checkedAt": "2026-12-11T06:11:26.959Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-26",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -214,13 +214,13 @@
       "id": "model-discovered-6ecba795d54626cad53a",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:43.472Z",
+        "checkedAt": "2026-12-11T06:11:52.685Z",
         "checkedSources": 1,
         "expectedSources": 1
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-07",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -269,13 +269,13 @@
       "id": "model-discovered-3a9d9aadba682a8cf86a",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:35.099Z",
+        "checkedAt": "2026-12-11T06:11:32.625Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-09-29",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -295,13 +295,13 @@
       "id": "model-discovered-96d8ab554f3c88811afc",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:43.472Z",
+        "checkedAt": "2026-12-11T06:11:52.685Z",
         "checkedSources": 1,
         "expectedSources": 1
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-09-28",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -373,13 +373,13 @@
       "id": "model-discovered-d60d296ac95690ca424d",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:33.100Z",
+        "checkedAt": "2026-12-11T06:11:27.157Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-09-23",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -399,13 +399,13 @@
       "id": "model-discovered-e7386b22a080146fd592",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:35.203Z",
+        "checkedAt": "2026-12-11T06:11:33.072Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-11-07",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -425,13 +425,13 @@
       "id": "model-discovered-d012f907c072513f5255",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:43.472Z",
+        "checkedAt": "2026-12-11T06:11:52.685Z",
         "checkedSources": 1,
         "expectedSources": 1
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-09-22",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -503,13 +503,13 @@
       "id": "model-discovered-1140963289b9cebf9fe9",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:41.601Z",
+        "checkedAt": "2026-12-11T06:11:49.361Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "NOT_CURRENTLY_AVAILABLE",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": null,
         "reasons": [
           "MODEL_LIFECYCLE_BLOCKED",
@@ -614,7 +614,7 @@
       "id": "model-discovered-7fc4e230104dfc645df6",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:37.000Z",
+        "checkedAt": "2026-12-11T06:11:37.599Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -640,7 +640,7 @@
       "id": "model-discovered-8afee28d5d048812f7aa",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:33.497Z",
+        "checkedAt": "2026-12-11T06:11:28.390Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -666,7 +666,7 @@
       "id": "model-discovered-a768321108810b45db76",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:33.402Z",
+        "checkedAt": "2026-12-11T06:11:28.010Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -1608,7 +1608,7 @@
       "id": "model-discovered-1b05544a1e38815ba050",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:36.681Z",
+        "checkedAt": "2026-12-11T06:11:36.710Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -1634,13 +1634,13 @@
       "id": "model-discovered-43e4ff83a595f03273e8",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:42.719Z",
+        "checkedAt": "2026-12-11T06:11:50.882Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -1660,13 +1660,13 @@
       "id": "model-discovered-6a30c69a24a2ba7616e7",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:38.608Z",
+        "checkedAt": "2026-12-11T06:11:41.583Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "NOT_CURRENTLY_AVAILABLE",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": null,
         "reasons": [
           "MODEL_LIFECYCLE_BLOCKED",
@@ -1690,13 +1690,13 @@
       "id": "model-discovered-01433a49c5cc60e7428c",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:38.489Z",
+        "checkedAt": "2026-12-11T06:11:41.412Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "NOT_CURRENTLY_AVAILABLE",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": null,
         "reasons": [
           "MODEL_LIFECYCLE_BLOCKED",
@@ -1720,13 +1720,13 @@
       "id": "model-discovered-c221dc89c0adc7bf58c9",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:42.808Z",
+        "checkedAt": "2026-12-11T06:11:51.118Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "NOT_CURRENTLY_AVAILABLE",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": null,
         "reasons": [
           "MODEL_LIFECYCLE_BLOCKED",
@@ -1750,13 +1750,13 @@
       "id": "model-discovered-731392d07973ec4dd374",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:42.995Z",
+        "checkedAt": "2026-12-11T06:11:51.347Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -1776,13 +1776,13 @@
       "id": "model-discovered-d59d6ddd57ee9a1e8d3f",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:41.502Z",
+        "checkedAt": "2026-12-11T06:11:49.128Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -1802,13 +1802,13 @@
       "id": "model-discovered-ee7fbd4ea5b036d8c4d8",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:43.088Z",
+        "checkedAt": "2026-12-11T06:11:51.643Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -1828,13 +1828,13 @@
       "id": "model-discovered-e7ad5bd7e714b6fbe0c3",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:39.578Z",
+        "checkedAt": "2026-12-11T06:11:44.462Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-13",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -1854,13 +1854,13 @@
       "id": "model-discovered-b9257ac7a2c8eaca2b5a",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:39.682Z",
+        "checkedAt": "2026-12-11T06:11:44.752Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-13",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -1880,13 +1880,13 @@
       "id": "model-discovered-b422818c6300cfc29362",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:40.400Z",
+        "checkedAt": "2026-12-11T06:11:46.677Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -1906,13 +1906,13 @@
       "id": "model-discovered-b9917ad913a137839464",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:40.909Z",
+        "checkedAt": "2026-12-11T06:11:48.055Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-09-06",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -1932,13 +1932,13 @@
       "id": "model-discovered-dcc1382081671253d9b5",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:41.394Z",
+        "checkedAt": "2026-12-11T06:11:48.895Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-13",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -1958,7 +1958,7 @@
       "id": "model-discovered-29fbee76cd37a78d0990",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:37.929Z",
+        "checkedAt": "2026-12-11T06:11:39.957Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -1984,13 +1984,13 @@
       "id": "model-discovered-8d6b0f1b6faadb07b615",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:39.774Z",
+        "checkedAt": "2026-12-11T06:11:44.980Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-13",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2010,7 +2010,7 @@
       "id": "model-discovered-436161bb8ac5f5490821",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:38.042Z",
+        "checkedAt": "2026-12-11T06:11:40.235Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -2036,7 +2036,7 @@
       "id": "model-discovered-8e9c857a7ff8235ea836",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:38.262Z",
+        "checkedAt": "2026-12-11T06:11:40.863Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -2062,7 +2062,7 @@
       "id": "model-discovered-da4390555129f7b96ace",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:40.725Z",
+        "checkedAt": "2026-12-11T06:11:47.529Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -2088,7 +2088,7 @@
       "id": "model-discovered-4b8ecb4f05c5a4a79952",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:37.508Z",
+        "checkedAt": "2026-12-11T06:11:38.893Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -2114,7 +2114,7 @@
       "id": "model-discovered-d6570eab7b1ee4f3f30b",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:38.350Z",
+        "checkedAt": "2026-12-11T06:11:41.221Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -2140,7 +2140,7 @@
       "id": "model-discovered-fa3ab9de6f363cec61d6",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:38.153Z",
+        "checkedAt": "2026-12-11T06:11:40.529Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -2166,7 +2166,7 @@
       "id": "model-discovered-c1f11abb445a94e20a49",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:40.820Z",
+        "checkedAt": "2026-12-11T06:11:47.882Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -2192,7 +2192,7 @@
       "id": "model-discovered-de551bae2539edcc71a7",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:37.422Z",
+        "checkedAt": "2026-12-11T06:11:38.652Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -2218,7 +2218,7 @@
       "id": "model-discovered-12c98d85d99fbc80d244",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:37.596Z",
+        "checkedAt": "2026-12-11T06:11:39.154Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -2244,13 +2244,13 @@
       "id": "model-discovered-a631362df6539c375a1f",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:38.998Z",
+        "checkedAt": "2026-12-11T06:11:42.734Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2270,13 +2270,13 @@
       "id": "model-discovered-76ac3061d43cbea99683",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:43.277Z",
+        "checkedAt": "2026-12-11T06:11:52.362Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2296,13 +2296,13 @@
       "id": "model-discovered-454d972053e3035f992c",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:39.121Z",
+        "checkedAt": "2026-12-11T06:11:43.126Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2322,13 +2322,13 @@
       "id": "model-discovered-1e9a4f1a438a4bfd5fd7",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:39.209Z",
+        "checkedAt": "2026-12-11T06:11:43.413Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2348,13 +2348,13 @@
       "id": "model-discovered-3e9e5798a0fcafec17d8",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:39.330Z",
+        "checkedAt": "2026-12-11T06:11:43.775Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2374,13 +2374,13 @@
       "id": "model-discovered-023f4743226707f70c92",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:42.540Z",
+        "checkedAt": "2026-12-11T06:11:50.614Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2400,13 +2400,13 @@
       "id": "model-discovered-e19c519e25aaefa93b0f",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:38.906Z",
+        "checkedAt": "2026-12-11T06:11:42.424Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2426,13 +2426,13 @@
       "id": "model-discovered-53da97192b53c9fb9cd4",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:43.189Z",
+        "checkedAt": "2026-12-11T06:11:51.986Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2452,13 +2452,13 @@
       "id": "model-discovered-96b3d6a8812d1bff8280",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:41.809Z",
+        "checkedAt": "2026-12-11T06:11:49.696Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2478,13 +2478,13 @@
       "id": "model-discovered-ac268b9c9424fa0d96c6",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:42.447Z",
+        "checkedAt": "2026-12-11T06:11:50.437Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2504,13 +2504,13 @@
       "id": "model-discovered-698a39834857c5ed27bb",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:42.333Z",
+        "checkedAt": "2026-12-11T06:11:50.032Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2530,13 +2530,13 @@
       "id": "model-discovered-a4d62a7cf5e798457d76",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:36.296Z",
+        "checkedAt": "2026-12-11T06:11:35.584Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-09-06",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2556,13 +2556,13 @@
       "id": "model-discovered-3e5d717e80573cf8d2f6",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:39.959Z",
+        "checkedAt": "2026-12-11T06:11:45.540Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2582,13 +2582,13 @@
       "id": "model-discovered-71a2a8fdc338e5099bd5",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:36.394Z",
+        "checkedAt": "2026-12-11T06:11:35.825Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-09-06",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2608,13 +2608,13 @@
       "id": "model-discovered-2a1c4b7a96497390d63a",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:40.098Z",
+        "checkedAt": "2026-12-11T06:11:45.852Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2634,13 +2634,13 @@
       "id": "model-discovered-7c76ed0b3a985bb4f0ae",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:39.871Z",
+        "checkedAt": "2026-12-11T06:11:45.324Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2660,13 +2660,13 @@
       "id": "model-discovered-a74c2e9d0a00080b78c4",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:38.809Z",
+        "checkedAt": "2026-12-11T06:11:42.201Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2686,13 +2686,13 @@
       "id": "model-discovered-0ec90986ddf2d16fa90e",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:35.867Z",
+        "checkedAt": "2026-12-11T06:11:34.639Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-11-07",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2712,13 +2712,13 @@
       "id": "model-discovered-70c3ac4805a382e7499d",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:36.144Z",
+        "checkedAt": "2026-12-11T06:11:35.238Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-09-06",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2738,13 +2738,13 @@
       "id": "model-discovered-5129934552dd2286e897",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:38.710Z",
+        "checkedAt": "2026-12-11T06:11:41.890Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2764,13 +2764,13 @@
       "id": "model-discovered-1fb968dfc97a50a275ea",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:35.964Z",
+        "checkedAt": "2026-12-11T06:11:34.976Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-09-06",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2790,13 +2790,13 @@
       "id": "model-discovered-7ae0b7ff37a648b21f2e",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:35.662Z",
+        "checkedAt": "2026-12-11T06:11:34.221Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-11-07",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2816,13 +2816,13 @@
       "id": "model-discovered-5813b29ae4f9cdf7224a",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:35.759Z",
+        "checkedAt": "2026-12-11T06:11:34.454Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-09-06",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2842,13 +2842,13 @@
       "id": "model-discovered-aa82e1844a4aa3932879",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:34.671Z",
+        "checkedAt": "2026-12-11T06:11:31.394Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-11-07",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2868,13 +2868,13 @@
       "id": "model-discovered-e65fdbebbfed99349ec2",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:35.567Z",
+        "checkedAt": "2026-12-11T06:11:34.048Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-11-07",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2894,13 +2894,13 @@
       "id": "model-gpt-5-6-sol",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:35.329Z",
+        "checkedAt": "2026-12-11T06:11:33.402Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-11-07",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2920,13 +2920,13 @@
       "id": "model-discovered-88b38a0be53dd343689c",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:35.448Z",
+        "checkedAt": "2026-12-11T06:11:33.851Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-11-07",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2946,13 +2946,13 @@
       "id": "model-discovered-e8ec7ed4b30b4efbaf48",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:34.989Z",
+        "checkedAt": "2026-12-11T06:11:32.241Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-09-06",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -2972,7 +2972,7 @@
       "id": "model-discovered-a7b8efc666342264a603",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:37.321Z",
+        "checkedAt": "2026-12-11T06:11:38.401Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -2998,7 +2998,7 @@
       "id": "model-discovered-81592b8b318be516dac4",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:37.842Z",
+        "checkedAt": "2026-12-11T06:11:39.602Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -3024,7 +3024,7 @@
       "id": "model-discovered-295b656c3e83b017a71f",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:34.290Z",
+        "checkedAt": "2026-12-11T06:11:30.603Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -3050,7 +3050,7 @@
       "id": "model-discovered-2cac746ef1a55cb5ac89",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:36.783Z",
+        "checkedAt": "2026-12-11T06:11:37.051Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -3076,7 +3076,7 @@
       "id": "model-discovered-d86884237412b2ed62cc",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:36.892Z",
+        "checkedAt": "2026-12-11T06:11:37.298Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -3102,7 +3102,7 @@
       "id": "model-discovered-4c927f8246106837b3d7",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:36.585Z",
+        "checkedAt": "2026-12-11T06:11:36.472Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -3128,7 +3128,7 @@
       "id": "model-discovered-bd0e51b349b405705836",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:36.499Z",
+        "checkedAt": "2026-12-11T06:11:36.086Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -3154,7 +3154,7 @@
       "id": "model-discovered-ecfe55f8a422ccdff7ed",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:33.995Z",
+        "checkedAt": "2026-12-11T06:11:29.855Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -3180,13 +3180,13 @@
       "id": "model-discovered-6c8c926518e94df93aed",
       "sourceCheck": {
         "state": "IDENTITY_CHANGED",
-        "checkedAt": "2026-12-10T03:41:34.791Z",
+        "checkedAt": "2026-12-11T06:11:31.615Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "UNKNOWN_REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": null,
         "reasons": [
           "API_UNKNOWN",
@@ -3209,13 +3209,13 @@
       "id": "model-discovered-b57640270d77a39ad172",
       "sourceCheck": {
         "state": "IDENTITY_CHANGED",
-        "checkedAt": "2026-12-10T03:41:34.887Z",
+        "checkedAt": "2026-12-11T06:11:31.953Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "UNKNOWN_REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": null,
         "reasons": [
           "API_UNKNOWN",
@@ -3238,7 +3238,7 @@
       "id": "model-discovered-54b047be8ad11af0a08a",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:37.224Z",
+        "checkedAt": "2026-12-11T06:11:38.137Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -3264,7 +3264,7 @@
       "id": "model-discovered-7c9ed0fdee8d576ec2c8",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:37.704Z",
+        "checkedAt": "2026-12-11T06:11:39.392Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -3290,7 +3290,7 @@
       "id": "model-discovered-0e29cdb1a9068369cdfd",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:34.201Z",
+        "checkedAt": "2026-12-11T06:11:30.371Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -3316,7 +3316,7 @@
       "id": "model-discovered-e76102c0aeab37be7be8",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:37.108Z",
+        "checkedAt": "2026-12-11T06:11:37.964Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -3342,7 +3342,7 @@
       "id": "model-discovered-7633f7280401e4fe7015",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:33.702Z",
+        "checkedAt": "2026-12-11T06:11:28.894Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -3368,7 +3368,7 @@
       "id": "model-discovered-5308f96edde33db43d93",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:33.799Z",
+        "checkedAt": "2026-12-11T06:11:29.251Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -3394,7 +3394,7 @@
       "id": "model-discovered-f0e3cd07004a27ba5e00",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:33.904Z",
+        "checkedAt": "2026-12-11T06:11:29.494Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -3420,7 +3420,7 @@
       "id": "model-discovered-f463fdf1af5e8e009dcc",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:34.095Z",
+        "checkedAt": "2026-12-11T06:11:30.166Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -3446,7 +3446,7 @@
       "id": "model-discovered-21e9947fc3d539478a0d",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:34.396Z",
+        "checkedAt": "2026-12-11T06:11:30.831Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
@@ -3472,13 +3472,13 @@
       "id": "model-discovered-726dd1e6cbcf8f3e2436",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:41.295Z",
+        "checkedAt": "2026-12-11T06:11:48.651Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -3498,13 +3498,13 @@
       "id": "model-discovered-3d24101d58fa0b07db6b",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:41.170Z",
+        "checkedAt": "2026-12-11T06:11:48.479Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -3524,13 +3524,13 @@
       "id": "model-discovered-c0466cbac6d887384649",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:40.604Z",
+        "checkedAt": "2026-12-11T06:11:47.350Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -3550,13 +3550,13 @@
       "id": "model-discovered-ea3b61e7225f020a5b7e",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:40.209Z",
+        "checkedAt": "2026-12-11T06:11:46.204Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -3576,13 +3576,13 @@
       "id": "model-discovered-368039b89b2d9e7f3dad",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:41.082Z",
+        "checkedAt": "2026-12-11T06:11:48.228Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -3602,13 +3602,13 @@
       "id": "model-discovered-1fd19c9c66c35da1b8ec",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:39.428Z",
+        "checkedAt": "2026-12-11T06:11:44.152Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -3628,13 +3628,13 @@
       "id": "model-discovered-738b169f6dadce123772",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:40.507Z",
+        "checkedAt": "2026-12-11T06:11:47.047Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"
@@ -3654,13 +3654,13 @@
       "id": "model-discovered-51d7e9ccbf0079432f1b",
       "sourceCheck": {
         "state": "CHECKED_NO_CHANGE",
-        "checkedAt": "2026-12-10T03:41:40.306Z",
+        "checkedAt": "2026-12-11T06:11:46.444Z",
         "checkedSources": 2,
         "expectedSources": 2
       },
       "eligibilityCheck": {
         "state": "REVIEW_REQUIRED",
-        "checkedAt": "2026-12-10T03:41:45.066Z",
+        "checkedAt": "2026-12-11T06:11:54.642Z",
         "stateChangedOn": "2026-10-02",
         "reasons": [
           "BEHAVIORAL_SCOPE_AND_METHOD_REQUIRE_REVIEW"

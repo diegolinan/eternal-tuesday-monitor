@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-10",
+  "edition": "2026-12-11",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "DBkTDkczWkg",
-    "text": "You can't shake hands with a clenched fist.",
-    "author": "Indira Gandhi"
+    "id": "HI5Afb6wjI8n",
+    "text": "What is a weed? A plant whose virtues have not yet been discovered.",
+    "author": "Ralph Waldo Emerson"
   },
-  "sha256": "8c38b201d7935ad5d5aa784455943e424e97b22d730827be44a149e43230f4b1"
+  "sha256": "5642801f5eb10054058b5736e2b567bb379bf4cfbe1bfc32f9bc26e078391a90"
 }
