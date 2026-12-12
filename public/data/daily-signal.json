@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-11",
+  "edition": "2026-12-12",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "HI5Afb6wjI8n",
-    "text": "What is a weed? A plant whose virtues have not yet been discovered.",
-    "author": "Ralph Waldo Emerson"
+    "id": "UXEo6vW4i1Jw",
+    "text": "Music in the soul can be heard by the universe.",
+    "author": "Laozi"
   },
-  "sha256": "5642801f5eb10054058b5736e2b567bb379bf4cfbe1bfc32f9bc26e078391a90"
+  "sha256": "f0c8dcf05059cd92a3946c56950a2ccec23e8b522b5028b50f755fdfebbf4a53"
 }

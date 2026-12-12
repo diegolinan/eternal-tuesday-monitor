@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "catalogSchemaVersion": "2.0.0",
-  "catalogCheckedThrough": "2026-12-02",
+  "catalogCheckedThrough": "2026-12-12",
   "vendors": [
     {
       "id": "vendor-anthropic",
@@ -553,6 +553,11 @@
           "id": "model-discovered-0bce11a7cb8d8694e874",
           "name": "GPT-6.2 Sol",
           "apiModelId": "gpt-6.2-sol"
+        },
+        {
+          "id": "model-discovered-0f15035bfe0f69687ce6",
+          "name": "GPT-6.3 Astra",
+          "apiModelId": "gpt-6.3-astra"
         },
         {
           "id": "model-discovered-a7b8efc666342264a603",

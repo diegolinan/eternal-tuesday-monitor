@@ -310,6 +310,60 @@
       ]
     },
     {
+      "id": "model-discovered-0f15035bfe0f69687ce6",
+      "vendor_id": "vendor-openai",
+      "name": "GPT-6.3 Astra",
+      "identity_status": "named",
+      "catalog_status": "ACCEPTED_DISCOVERY",
+      "api_model_id": "gpt-6.3-astra",
+      "aliases": [],
+      "release_state": "DISCOVERED",
+      "relevance_state": "DISCOVERED_RELEVANT",
+      "relevance_review": {
+        "status": "POLICY_CLASSIFIED",
+        "reviewed_on": "2026-12-12",
+        "reason": "The reviewed policy tracks OpenAI general-purpose, reasoning and coding model families.",
+        "policy_id": "official-model-relevance-v1",
+        "rule_id": "openai-general-or-agentic"
+      },
+      "supersedes_model_id": null,
+      "supersession_review": null,
+      "discovery_provenance": [
+        {
+          "source_id": "discovery-openai-docs",
+          "url": "https://developers.openai.com/api/docs/models/all",
+          "checked_on": "2026-12-12",
+          "sha256": "ce44d28168fff8e5aba65a0a25b4dbb907d3d93103eb4bb140194f8c3d22ad34",
+          "fetched_at": "2026-12-12T06:10:30.462Z",
+          "etag": null,
+          "last_modified": null,
+          "adapter": "openai-docs",
+          "adapter_version": "1",
+          "parser_version": "5",
+          "checked_from_commit": "a8f19a35009a2752d81bf46e5d674c3532c632c2",
+          "raw_snapshot_artifact": "official-model-discovery-sources",
+          "raw_snapshot_path": "discovery-openai-docs/ce44d28168fff8e5aba65a0a25b4dbb907d3d93103eb4bb140194f8c3d22ad34.html.gz",
+          "raw_snapshot_retention_days": 90
+        },
+        {
+          "source_id": "discovery-openai-docs",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+          "checked_on": "2026-12-12",
+          "sha256": "2927d9b1378165efb49280ea0cf23ea4a0745125c29a8a9b3f9fbf1293b6e546",
+          "fetched_at": "2026-12-12T06:10:30.878Z",
+          "etag": null,
+          "last_modified": null,
+          "adapter": "openai-docs",
+          "adapter_version": "1",
+          "parser_version": "5",
+          "checked_from_commit": "a8f19a35009a2752d81bf46e5d674c3532c632c2",
+          "raw_snapshot_artifact": "official-model-discovery-sources",
+          "raw_snapshot_path": "discovery-openai-docs/2927d9b1378165efb49280ea0cf23ea4a0745125c29a8a9b3f9fbf1293b6e546.html.gz",
+          "raw_snapshot_retention_days": 90
+        }
+      ]
+    },
+    {
       "id": "model-discovered-1140963289b9cebf9fe9",
       "vendor_id": "vendor-openai",
       "name": "ChatGPT-4o Model",
