@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-12",
+  "edition": "2026-12-13",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "UXEo6vW4i1Jw",
-    "text": "Music in the soul can be heard by the universe.",
-    "author": "Laozi"
+    "id": "HBLejCmmWoIy",
+    "text": "Happiness mainly comes from our own attitude, rather than from external factors.",
+    "author": "Dalai Lama"
   },
-  "sha256": "f0c8dcf05059cd92a3946c56950a2ccec23e8b522b5028b50f755fdfebbf4a53"
+  "sha256": "0bed1f53218432446d0c6cf7fc998a427ca845ea890681984f9324cc8e8c068a"
 }
