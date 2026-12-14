@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-13",
+  "edition": "2026-12-14",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "HBLejCmmWoIy",
-    "text": "Happiness mainly comes from our own attitude, rather than from external factors.",
-    "author": "Dalai Lama"
+    "id": "ptXMNgrdhksD",
+    "text": "In three words I can sum up everything I've learned about life: it goes on.",
+    "author": "Robert Frost"
   },
-  "sha256": "0bed1f53218432446d0c6cf7fc998a427ca845ea890681984f9324cc8e8c068a"
+  "sha256": "32f9a770d7433f3489641c2d3b63721c3149241115be2b8257d85cfc994e59df"
 }
