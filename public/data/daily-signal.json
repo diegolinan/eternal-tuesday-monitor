@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-14",
+  "edition": "2026-12-15",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "ptXMNgrdhksD",
-    "text": "In three words I can sum up everything I've learned about life: it goes on.",
-    "author": "Robert Frost"
+    "id": "8Lkh3gqcSh",
+    "text": "Difficulties increase the nearer we get to the goal.",
+    "author": "Johann Wolfgang von Goethe"
   },
-  "sha256": "32f9a770d7433f3489641c2d3b63721c3149241115be2b8257d85cfc994e59df"
+  "sha256": "cdd54c04dea99446aed6dc9db2898c175afd665fad0c221fc13ae752ae0fba49"
 }
