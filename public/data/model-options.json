@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "catalogSchemaVersion": "2.0.0",
-  "catalogCheckedThrough": "2026-12-12",
+  "catalogCheckedThrough": "2026-12-18",
   "vendors": [
     {
       "id": "vendor-anthropic",
@@ -623,6 +623,11 @@
           "id": "model-discovered-bf6633ec0c95458490bf",
           "name": "GPT-Live-1.1",
           "apiModelId": "gpt-live-1.1"
+        },
+        {
+          "id": "model-discovered-eb3498096d0693c124ce",
+          "name": "GPT-Live-1.2",
+          "apiModelId": "gpt-live-1.2"
         },
         {
           "id": "model-discovered-ecfe55f8a422ccdff7ed",

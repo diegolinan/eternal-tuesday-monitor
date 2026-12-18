@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-17",
+  "edition": "2026-12-18",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "1gJ03696_R",
-    "text": "Never complain and never explain.",
-    "author": "Benjamin Disraeli"
+    "id": "IMaTFWBHMmv",
+    "text": "Friendship marks a life even more deeply than love. Love risks degenerating into obsession, friendship is never anything but sharing.",
+    "author": "Elie Wiesel"
   },
-  "sha256": "1980df33bf6aaece12ea0428e10b7b86f6895ee928d233bc168fe134ad781ff3"
+  "sha256": "20f2354a80f76c13284377aa9d852e11a8d9da6d3c78c1817e0d09e389921129"
 }

@@ -6275,6 +6275,60 @@
       ]
     },
     {
+      "id": "model-discovered-eb3498096d0693c124ce",
+      "vendor_id": "vendor-openai",
+      "name": "GPT-Live-1.2",
+      "identity_status": "named",
+      "catalog_status": "ACCEPTED_DISCOVERY",
+      "api_model_id": "gpt-live-1.2",
+      "aliases": [],
+      "release_state": "DISCOVERED",
+      "relevance_state": "CATALOG_ONLY",
+      "relevance_review": {
+        "status": "POLICY_CLASSIFIED",
+        "reviewed_on": "2026-12-18",
+        "reason": "A structured identifier marks a specialized modality or harness outside the Monitor's current temporal/state focus.",
+        "policy_id": "official-model-relevance-v1",
+        "rule_id": "specialized-modality-catalog-only"
+      },
+      "supersedes_model_id": null,
+      "supersession_review": null,
+      "discovery_provenance": [
+        {
+          "source_id": "discovery-openai-docs",
+          "url": "https://developers.openai.com/api/docs/models/all",
+          "checked_on": "2026-12-18",
+          "sha256": "d942b24028cedbb45f6f14674a7ebc78d916f202561bd0bb79b6a915eecd94e4",
+          "fetched_at": "2026-12-18T17:54:21.922Z",
+          "etag": null,
+          "last_modified": null,
+          "adapter": "openai-docs",
+          "adapter_version": "1",
+          "parser_version": "5",
+          "checked_from_commit": "f5ea1b766c33a549d0862ac9cbab5633514a49e8",
+          "raw_snapshot_artifact": "official-model-discovery-sources",
+          "raw_snapshot_path": "discovery-openai-docs/d942b24028cedbb45f6f14674a7ebc78d916f202561bd0bb79b6a915eecd94e4.html.gz",
+          "raw_snapshot_retention_days": 90
+        },
+        {
+          "source_id": "discovery-openai-docs",
+          "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2",
+          "checked_on": "2026-12-18",
+          "sha256": "3bdc4b6a7cd60e00a1d8bf74c651c6e68c68d46cae4bc1c9b5a59bc4156a7c8d",
+          "fetched_at": "2026-12-18T17:54:25.021Z",
+          "etag": null,
+          "last_modified": null,
+          "adapter": "openai-docs",
+          "adapter_version": "1",
+          "parser_version": "5",
+          "checked_from_commit": "f5ea1b766c33a549d0862ac9cbab5633514a49e8",
+          "raw_snapshot_artifact": "official-model-discovery-sources",
+          "raw_snapshot_path": "discovery-openai-docs/3bdc4b6a7cd60e00a1d8bf74c651c6e68c68d46cae4bc1c9b5a59bc4156a7c8d.html.gz",
+          "raw_snapshot_retention_days": 90
+        }
+      ]
+    },
+    {
       "id": "model-discovered-ecfe55f8a422ccdff7ed",
       "vendor_id": "vendor-openai",
       "name": "GPT-Live-Transcribe",
