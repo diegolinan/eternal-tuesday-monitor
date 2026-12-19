@@ -2776,6 +2776,44 @@
       ]
     },
     {
+      "id": "model-discovered-69a0cb872a47c7383063",
+      "vendor_id": "vendor-anthropic",
+      "name": "Claude Fable 5.2",
+      "identity_status": "named",
+      "catalog_status": "ACCEPTED_DISCOVERY",
+      "api_model_id": "claude-fable-5-2",
+      "aliases": [],
+      "release_state": "DISCOVERED",
+      "relevance_state": "REVIEW_REQUIRED",
+      "relevance_review": {
+        "status": "REVIEW_REQUIRED",
+        "reviewed_on": "2026-12-19",
+        "reason": "Human review required: RELEVANCE_REQUIRES_REVIEW.",
+        "policy_id": "official-model-relevance-v1",
+        "rule_id": "fallback-review"
+      },
+      "supersedes_model_id": null,
+      "supersession_review": null,
+      "discovery_provenance": [
+        {
+          "source_id": "discovery-anthropic-docs",
+          "url": "https://platform.claude.com/docs/en/models/overview",
+          "checked_on": "2026-12-19",
+          "sha256": "ea77cbb7131c10583dedcac5832c18acb620cbce420748f3727c4f77b95570f6",
+          "fetched_at": "2026-12-19T17:18:38.993Z",
+          "etag": null,
+          "last_modified": null,
+          "adapter": "anthropic-docs",
+          "adapter_version": "1",
+          "parser_version": "1",
+          "checked_from_commit": "01f13958227759c06aa6e294be901efdcde2efb3",
+          "raw_snapshot_artifact": "official-model-discovery-sources",
+          "raw_snapshot_path": "discovery-anthropic-docs/ea77cbb7131c10583dedcac5832c18acb620cbce420748f3727c4f77b95570f6.html.gz",
+          "raw_snapshot_retention_days": 90
+        }
+      ]
+    },
+    {
       "id": "model-discovered-6a30c69a24a2ba7616e7",
       "vendor_id": "vendor-openai",
       "name": "Daybreak Blue",
