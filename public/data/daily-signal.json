@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-18",
+  "edition": "2026-12-19",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "IMaTFWBHMmv",
-    "text": "Friendship marks a life even more deeply than love. Love risks degenerating into obsession, friendship is never anything but sharing.",
-    "author": "Elie Wiesel"
+    "id": "aMbVRktKAJ",
+    "text": "Success consists of going from failure to failure without loss of enthusiasm.",
+    "author": "Winston Churchill"
   },
-  "sha256": "20f2354a80f76c13284377aa9d852e11a8d9da6d3c78c1817e0d09e389921129"
+  "sha256": "51947aa49fdfc2c83ba2f6dce0e1a7fef6739e19628932de28218ae05c5806e5"
 }

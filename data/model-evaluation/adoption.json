@@ -261,8 +261,8 @@
       "model_id": "model-discovered-0ec90986ddf2d16fa90e",
       "vendor_id": "vendor-openai",
       "api_model_id": "gpt-5.4",
-      "originating_discovery_event_id": "discovery-dbd52b9af4e75aba83cb4ed5",
-      "assessed_on": "2026-11-07",
+      "originating_discovery_event_id": "discovery-211799dc00d0ea9aa13b2600",
+      "assessed_on": "2026-12-19",
       "api_availability": {
         "state": "UNKNOWN",
         "reasons": [
@@ -1451,8 +1451,8 @@
       "model_id": "model-discovered-4319632508e1adccabaa",
       "vendor_id": "vendor-openai",
       "api_model_id": "gpt-6-cyber",
-      "originating_discovery_event_id": "discovery-b4a00ea7446786233271c87d",
-      "assessed_on": "2026-11-05",
+      "originating_discovery_event_id": "discovery-4f44a668c7d055ab3ae46a85",
+      "assessed_on": "2026-12-19",
       "api_availability": {
         "state": "UNKNOWN",
         "reasons": [
@@ -3151,8 +3151,8 @@
       "model_id": "model-discovered-7ae0b7ff37a648b21f2e",
       "vendor_id": "vendor-openai",
       "api_model_id": "gpt-5.5",
-      "originating_discovery_event_id": "discovery-f24a3c0d5a94ac92a013af0d",
-      "assessed_on": "2026-11-07",
+      "originating_discovery_event_id": "discovery-c62f5c0f3bd30a6a6a228850",
+      "assessed_on": "2026-12-19",
       "api_availability": {
         "state": "UNKNOWN",
         "reasons": [
@@ -3491,8 +3491,8 @@
       "model_id": "model-discovered-88b38a0be53dd343689c",
       "vendor_id": "vendor-openai",
       "api_model_id": "gpt-5.6-terra",
-      "originating_discovery_event_id": "discovery-7c4ef4fc995a42c84cf0ad6f",
-      "assessed_on": "2026-11-07",
+      "originating_discovery_event_id": "discovery-74b91f3dbf7a1d19ee0d3512",
+      "assessed_on": "2026-12-19",
       "api_availability": {
         "state": "UNKNOWN",
         "reasons": [
@@ -4256,8 +4256,8 @@
       "model_id": "model-discovered-aa82e1844a4aa3932879",
       "vendor_id": "vendor-openai",
       "api_model_id": "gpt-5.6-cyber",
-      "originating_discovery_event_id": "discovery-ad3871d9075197737972811b",
-      "assessed_on": "2026-11-07",
+      "originating_discovery_event_id": "discovery-92eea30452941572b7d14c12",
+      "assessed_on": "2026-12-19",
       "api_availability": {
         "state": "UNKNOWN",
         "reasons": [
@@ -5531,8 +5531,8 @@
       "model_id": "model-discovered-e65fdbebbfed99349ec2",
       "vendor_id": "vendor-openai",
       "api_model_id": "gpt-5.6-luna",
-      "originating_discovery_event_id": "discovery-bd620f5be9470907f6f7bec1",
-      "assessed_on": "2026-11-07",
+      "originating_discovery_event_id": "discovery-1082c1ce262248fa34fe3029",
+      "assessed_on": "2026-12-19",
       "api_availability": {
         "state": "UNKNOWN",
         "reasons": [
@@ -5616,8 +5616,8 @@
       "model_id": "model-discovered-e7386b22a080146fd592",
       "vendor_id": "vendor-openai",
       "api_model_id": "gpt-6-sol",
-      "originating_discovery_event_id": "discovery-e54378f64ac95f885221cb38",
-      "assessed_on": "2026-11-07",
+      "originating_discovery_event_id": "discovery-963539eb2a1aadf8e00f2542",
+      "assessed_on": "2026-12-19",
       "api_availability": {
         "state": "UNKNOWN",
         "reasons": [
@@ -6466,8 +6466,8 @@
       "model_id": "model-gpt-5-6-sol",
       "vendor_id": "vendor-openai",
       "api_model_id": "gpt-5.6-sol",
-      "originating_discovery_event_id": "discovery-a419225ee640d39ecb00d8e1",
-      "assessed_on": "2026-11-07",
+      "originating_discovery_event_id": "discovery-f0c83deaf4a31d788f7abc14",
+      "assessed_on": "2026-12-19",
       "api_availability": {
         "state": "UNKNOWN",
         "reasons": [
