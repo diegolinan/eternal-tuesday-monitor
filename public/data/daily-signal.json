@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-19",
+  "edition": "2026-12-20",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "aMbVRktKAJ",
-    "text": "Success consists of going from failure to failure without loss of enthusiasm.",
-    "author": "Winston Churchill"
+    "id": "Yul4uqMwfA1",
+    "text": "What other people may find in poetry or art museums, I find in the flight of a good drive.",
+    "author": "Arnold Palmer"
   },
-  "sha256": "51947aa49fdfc2c83ba2f6dce0e1a7fef6739e19628932de28218ae05c5806e5"
+  "sha256": "a051e3704f3ed8d866dce87344fc635a79e8078d805cf202db9a066428034ae3"
 }
