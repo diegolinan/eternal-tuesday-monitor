@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-20",
+  "edition": "2026-12-21",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "Yul4uqMwfA1",
-    "text": "What other people may find in poetry or art museums, I find in the flight of a good drive.",
-    "author": "Arnold Palmer"
+    "id": "cuSc59CHihhm",
+    "text": "If you want a thing done well, do it yourself.",
+    "author": "Napoleon"
   },
-  "sha256": "a051e3704f3ed8d866dce87344fc635a79e8078d805cf202db9a066428034ae3"
+  "sha256": "69d5701718d6fa17bbd67b3480a9656c1fd1b6922702d23e02fddcd5acc92ee4"
 }

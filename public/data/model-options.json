@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "catalogSchemaVersion": "2.0.0",
-  "catalogCheckedThrough": "2026-12-19",
+  "catalogCheckedThrough": "2026-12-21",
   "vendors": [
     {
       "id": "vendor-anthropic",
@@ -28,6 +28,11 @@
           "apiModelId": "claude-opus-5-5"
         },
         {
+          "id": "model-discovered-ed788668645b70dac137",
+          "name": "Claude Opus 5.6",
+          "apiModelId": "claude-opus-5-6"
+        },
+        {
           "id": "model-discovered-473d2baac36d5968b9d0",
           "name": "Claude Sonnet 5",
           "apiModelId": "claude-sonnet-5"
@@ -36,6 +41,11 @@
           "id": "model-discovered-96d8ab554f3c88811afc",
           "name": "Claude Sonnet 5.5",
           "apiModelId": "claude-sonnet-5-5"
+        },
+        {
+          "id": "model-discovered-1fc0659367e5e42b8577",
+          "name": "Claude Sonnet 5.6",
+          "apiModelId": "claude-sonnet-5-6"
         },
         {
           "id": "model-fable-5",
@@ -548,6 +558,11 @@
           "id": "model-discovered-6da6fc40491d8151f8f7",
           "name": "GPT-6.2 Astra",
           "apiModelId": "gpt-6.2-astra"
+        },
+        {
+          "id": "model-discovered-f107ddca900d7cc27740",
+          "name": "GPT-6.2 Cyber",
+          "apiModelId": "gpt-6.2-cyber"
         },
         {
           "id": "model-discovered-0bce11a7cb8d8694e874",

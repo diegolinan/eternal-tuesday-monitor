@@ -878,6 +878,44 @@
       ]
     },
     {
+      "id": "model-discovered-1fc0659367e5e42b8577",
+      "vendor_id": "vendor-anthropic",
+      "name": "Claude Sonnet 5.6",
+      "identity_status": "named",
+      "catalog_status": "ACCEPTED_DISCOVERY",
+      "api_model_id": "claude-sonnet-5-6",
+      "aliases": [],
+      "release_state": "DISCOVERED",
+      "relevance_state": "DISCOVERED_RELEVANT",
+      "relevance_review": {
+        "status": "POLICY_CLASSIFIED",
+        "reviewed_on": "2026-12-21",
+        "reason": "The reviewed policy tracks Claude general-purpose model families.",
+        "policy_id": "official-model-relevance-v1",
+        "rule_id": "anthropic-general-or-agentic"
+      },
+      "supersedes_model_id": null,
+      "supersession_review": null,
+      "discovery_provenance": [
+        {
+          "source_id": "discovery-anthropic-docs",
+          "url": "https://platform.claude.com/docs/en/models/overview",
+          "checked_on": "2026-12-21",
+          "sha256": "0919ff9ad18fc756d289ce6994b4b95ece90f1956eaeec36047b74b600e2b0e9",
+          "fetched_at": "2026-12-21T21:18:38.777Z",
+          "etag": null,
+          "last_modified": null,
+          "adapter": "anthropic-docs",
+          "adapter_version": "1",
+          "parser_version": "1",
+          "checked_from_commit": "8f16e0492e1fdd27bbda9774f72be3ea28885fed",
+          "raw_snapshot_artifact": "official-model-discovery-sources",
+          "raw_snapshot_path": "discovery-anthropic-docs/0919ff9ad18fc756d289ce6994b4b95ece90f1956eaeec36047b74b600e2b0e9.html.gz",
+          "raw_snapshot_retention_days": 90
+        }
+      ]
+    },
+    {
       "id": "model-discovered-1fd19c9c66c35da1b8ec",
       "vendor_id": "vendor-openai",
       "name": "o3-pro",
@@ -6383,6 +6421,44 @@
       ]
     },
     {
+      "id": "model-discovered-ed788668645b70dac137",
+      "vendor_id": "vendor-anthropic",
+      "name": "Claude Opus 5.6",
+      "identity_status": "named",
+      "catalog_status": "ACCEPTED_DISCOVERY",
+      "api_model_id": "claude-opus-5-6",
+      "aliases": [],
+      "release_state": "DISCOVERED",
+      "relevance_state": "DISCOVERED_RELEVANT",
+      "relevance_review": {
+        "status": "POLICY_CLASSIFIED",
+        "reviewed_on": "2026-12-21",
+        "reason": "The reviewed policy tracks Claude general-purpose model families.",
+        "policy_id": "official-model-relevance-v1",
+        "rule_id": "anthropic-general-or-agentic"
+      },
+      "supersedes_model_id": null,
+      "supersession_review": null,
+      "discovery_provenance": [
+        {
+          "source_id": "discovery-anthropic-docs",
+          "url": "https://platform.claude.com/docs/en/models/overview",
+          "checked_on": "2026-12-21",
+          "sha256": "0919ff9ad18fc756d289ce6994b4b95ece90f1956eaeec36047b74b600e2b0e9",
+          "fetched_at": "2026-12-21T21:18:38.777Z",
+          "etag": null,
+          "last_modified": null,
+          "adapter": "anthropic-docs",
+          "adapter_version": "1",
+          "parser_version": "1",
+          "checked_from_commit": "8f16e0492e1fdd27bbda9774f72be3ea28885fed",
+          "raw_snapshot_artifact": "official-model-discovery-sources",
+          "raw_snapshot_path": "discovery-anthropic-docs/0919ff9ad18fc756d289ce6994b4b95ece90f1956eaeec36047b74b600e2b0e9.html.gz",
+          "raw_snapshot_retention_days": 90
+        }
+      ]
+    },
+    {
       "id": "model-discovered-ee0a631bc7a1c2147ca6",
       "vendor_id": "vendor-google",
       "name": "Nano Banana 2 Lite",
@@ -6524,6 +6600,60 @@
           "checked_from_commit": "55e5671a84615942cb239dce4b8efe010ec65fb0",
           "raw_snapshot_artifact": "official-model-discovery-sources",
           "raw_snapshot_path": "discovery-openai-docs/2ad19aeea521c414cdab0c4a1f5ff8cf1a53b6b195c78cdca80ab8ad68b389e8.html.gz",
+          "raw_snapshot_retention_days": 90
+        }
+      ]
+    },
+    {
+      "id": "model-discovered-f107ddca900d7cc27740",
+      "vendor_id": "vendor-openai",
+      "name": "GPT-6.2 Cyber",
+      "identity_status": "named",
+      "catalog_status": "ACCEPTED_DISCOVERY",
+      "api_model_id": "gpt-6.2-cyber",
+      "aliases": [],
+      "release_state": "DISCOVERED",
+      "relevance_state": "DISCOVERED_RELEVANT",
+      "relevance_review": {
+        "status": "POLICY_CLASSIFIED",
+        "reviewed_on": "2026-12-21",
+        "reason": "The reviewed policy tracks OpenAI general-purpose, reasoning and coding model families.",
+        "policy_id": "official-model-relevance-v1",
+        "rule_id": "openai-general-or-agentic"
+      },
+      "supersedes_model_id": null,
+      "supersession_review": null,
+      "discovery_provenance": [
+        {
+          "source_id": "discovery-openai-docs",
+          "url": "https://developers.openai.com/api/docs/models/all",
+          "checked_on": "2026-12-21",
+          "sha256": "0f69112f0126df64e4a8f15134231e15adb7a07fc6de0bf9864df2352a2f1158",
+          "fetched_at": "2026-12-21T21:18:22.872Z",
+          "etag": null,
+          "last_modified": null,
+          "adapter": "openai-docs",
+          "adapter_version": "1",
+          "parser_version": "5",
+          "checked_from_commit": "8f16e0492e1fdd27bbda9774f72be3ea28885fed",
+          "raw_snapshot_artifact": "official-model-discovery-sources",
+          "raw_snapshot_path": "discovery-openai-docs/0f69112f0126df64e4a8f15134231e15adb7a07fc6de0bf9864df2352a2f1158.html.gz",
+          "raw_snapshot_retention_days": 90
+        },
+        {
+          "source_id": "discovery-openai-docs",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.2-cyber",
+          "checked_on": "2026-12-21",
+          "sha256": "6cb3d36435f6818771635115caa89b3facc49a2eba434f366926a7b5cf70c253",
+          "fetched_at": "2026-12-21T21:18:25.791Z",
+          "etag": null,
+          "last_modified": null,
+          "adapter": "openai-docs",
+          "adapter_version": "1",
+          "parser_version": "5",
+          "checked_from_commit": "8f16e0492e1fdd27bbda9774f72be3ea28885fed",
+          "raw_snapshot_artifact": "official-model-discovery-sources",
+          "raw_snapshot_path": "discovery-openai-docs/6cb3d36435f6818771635115caa89b3facc49a2eba434f366926a7b5cf70c253.html.gz",
           "raw_snapshot_retention_days": 90
         }
       ]
