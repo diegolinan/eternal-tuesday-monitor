@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-21",
+  "edition": "2026-12-22",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "cuSc59CHihhm",
-    "text": "If you want a thing done well, do it yourself.",
-    "author": "Napoleon"
+    "id": "nBSAX0LazBDt",
+    "text": "If A is success in life, then A equals x plus y plus z. Work is x; y is play; and z is keeping your mouth shut.",
+    "author": "Albert Einstein"
   },
-  "sha256": "69d5701718d6fa17bbd67b3480a9656c1fd1b6922702d23e02fddcd5acc92ee4"
+  "sha256": "98c9376e9874aef6f27bf53013f9694dfb0783de19ee2a9648c4e4f94f43459d"
 }
