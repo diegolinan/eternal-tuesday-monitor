@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-22",
+  "edition": "2026-12-23",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "nBSAX0LazBDt",
-    "text": "If A is success in life, then A equals x plus y plus z. Work is x; y is play; and z is keeping your mouth shut.",
-    "author": "Albert Einstein"
+    "id": "KpV6OHS8Xn",
+    "text": "What sweetness is left in life, if you take away friendship? Robbing life of friendship is like robbing the world of the sun. A true friend is more to be esteemed than kinsfolk.",
+    "author": "Cicero"
   },
-  "sha256": "98c9376e9874aef6f27bf53013f9694dfb0783de19ee2a9648c4e4f94f43459d"
+  "sha256": "5c8cbf4a01ec732f891fef636a4dd569830d464b79292acbe81522be001b5780"
 }
