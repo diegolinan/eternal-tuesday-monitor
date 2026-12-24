@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-23",
+  "edition": "2026-12-24",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "KpV6OHS8Xn",
-    "text": "What sweetness is left in life, if you take away friendship? Robbing life of friendship is like robbing the world of the sun. A true friend is more to be esteemed than kinsfolk.",
-    "author": "Cicero"
+    "id": "QdK00IhCNX",
+    "text": "If you're changing the world, you're working on important things. You're excited to get up in the morning.",
+    "author": "Larry Page"
   },
-  "sha256": "5c8cbf4a01ec732f891fef636a4dd569830d464b79292acbe81522be001b5780"
+  "sha256": "e97dffcd13b70db2f9181e0fbc60d8711d88bad06fc575e6bb61a064ce56513f"
 }
