@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-24",
+  "edition": "2026-12-25",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "QdK00IhCNX",
-    "text": "If you're changing the world, you're working on important things. You're excited to get up in the morning.",
-    "author": "Larry Page"
+    "id": "p3WMuYECz33S",
+    "text": "The meaning I picked, the one that changed my life: Overcome fear, behold wonder.",
+    "author": "Richard Bach"
   },
-  "sha256": "e97dffcd13b70db2f9181e0fbc60d8711d88bad06fc575e6bb61a064ce56513f"
+  "sha256": "b3e7ad796298a7cd1cf58b936d4dfb065b63f8b3d9e2e683ef749f0689e266e1"
 }
