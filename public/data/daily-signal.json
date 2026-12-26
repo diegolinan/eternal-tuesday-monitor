@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-25",
+  "edition": "2026-12-26",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "p3WMuYECz33S",
-    "text": "The meaning I picked, the one that changed my life: Overcome fear, behold wonder.",
-    "author": "Richard Bach"
+    "id": "5U3Qdp9L0OId",
+    "text": "Friends are those rare people who ask how we are and then wait to hear the answer.",
+    "author": "Ed Cunningham"
   },
-  "sha256": "b3e7ad796298a7cd1cf58b936d4dfb065b63f8b3d9e2e683ef749f0689e266e1"
+  "sha256": "4b648146b41f44a88b326420ed5ceefc23ffbcb940dbdb02a8c57db8a0a8c2d5"
 }
