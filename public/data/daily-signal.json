@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-27",
+  "edition": "2026-12-28",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "2gO92SUDmhSk",
-    "text": "Work for something because it is good, not just because it stands a chance to succeed.",
-    "author": "Václav Havel"
+    "id": "APsci40ULi",
+    "text": "Technology frightens me to death. It's designed by engineers to impress other engineers. And they always come with instruction booklets that are written by engineers for other engineers — which is why almost no technology ever works.",
+    "author": "John Cleese"
   },
-  "sha256": "e507b5ccab196342a22e347446cbd766e262315f45d80c3396485be1fa3ee642"
+  "sha256": "d885372d652f3072c490a8a75d05c82fae330ad411d34631966f6f07a410e4cb"
 }
