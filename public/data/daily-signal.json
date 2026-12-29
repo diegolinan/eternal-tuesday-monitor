@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-28",
+  "edition": "2026-12-29",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "APsci40ULi",
-    "text": "Technology frightens me to death. It's designed by engineers to impress other engineers. And they always come with instruction booklets that are written by engineers for other engineers — which is why almost no technology ever works.",
-    "author": "John Cleese"
+    "id": "mJqyHSkJN",
+    "text": "Genius is one percent inspiration and ninety-nine percent perspiration.",
+    "author": "Thomas Edison"
   },
-  "sha256": "d885372d652f3072c490a8a75d05c82fae330ad411d34631966f6f07a410e4cb"
+  "sha256": "80a906e31faf28a03002c72ed4eddd7b4e85c2e9d5ec006cfbb3d46f06b03197"
 }
