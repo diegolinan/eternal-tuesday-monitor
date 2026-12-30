@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-29",
+  "edition": "2026-12-30",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "mJqyHSkJN",
-    "text": "Genius is one percent inspiration and ninety-nine percent perspiration.",
-    "author": "Thomas Edison"
+    "id": "TEgn6Rf8GdtQ",
+    "text": "Peace is not something you wish for. It's something you make, something you do, something you are, and something you give away.",
+    "author": "Robert Fulghum"
   },
-  "sha256": "80a906e31faf28a03002c72ed4eddd7b4e85c2e9d5ec006cfbb3d46f06b03197"
+  "sha256": "966dc12f4144532c7e8c7abac20ae228cb679e1f5277b6d34b2294793c3cf586"
 }
