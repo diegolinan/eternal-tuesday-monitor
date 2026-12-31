@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-30",
+  "edition": "2026-12-31",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "TEgn6Rf8GdtQ",
-    "text": "Peace is not something you wish for. It's something you make, something you do, something you are, and something you give away.",
-    "author": "Robert Fulghum"
+    "id": "l3-XvfRVtd",
+    "text": "Let my skin and sinews and bones dry up, together with all the flesh and blood of my body! I welcome it! But I will not move from this spot until I have attained the supreme and final wisdom.",
+    "author": "The Buddha"
   },
-  "sha256": "966dc12f4144532c7e8c7abac20ae228cb679e1f5277b6d34b2294793c3cf586"
+  "sha256": "d918839c1806db6e584a4e700aa607327446747c640cac80d3185555d5053eda"
 }
