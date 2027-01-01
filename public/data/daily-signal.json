@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "edition": "2026-12-31",
+  "edition": "2027-01-01",
   "source": "https://raw.githubusercontent.com/quotable-io/data/20037e8161167d25e971d2dcfe1ee0398eb8eb89/data/quotes.json",
   "quote": {
-    "id": "l3-XvfRVtd",
-    "text": "Let my skin and sinews and bones dry up, together with all the flesh and blood of my body! I welcome it! But I will not move from this spot until I have attained the supreme and final wisdom.",
-    "author": "The Buddha"
+    "id": "1IyeJ8SjYlLe",
+    "text": "No valid plans for the future can be made by those who have no capacity for living now.",
+    "author": "Alan Watts"
   },
-  "sha256": "d918839c1806db6e584a4e700aa607327446747c640cac80d3185555d5053eda"
+  "sha256": "09b93d87a2a07999e77d33147ae8f343783b10ca56e39c6e1a6482f0d2f226a2"
 }
